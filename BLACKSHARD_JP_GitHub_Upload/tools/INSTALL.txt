@@ -1,9 +1,0 @@
-BLACKSHARD Japanese localization - unofficial patch
-1. Close the game. Remove older Japanese add-on PAKs from the Paks folder.
-2. If updating an already patched PAK, run the previous version's Restore.cmd first.
-3. Extract this ZIP and run Install.cmd.
-4. Enter the path to the game's BLACKSHARD\Content\Paks folder.
-5. Launch the game in English or French.
-Restore.cmd restores the original from the verified .original.bak backup.
-The exact original PAK is required; hash mismatches are rejected.
-Neither UCAS nor UTOC nor save files are modified.
